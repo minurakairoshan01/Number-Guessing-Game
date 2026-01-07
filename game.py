@@ -2,10 +2,10 @@ import random
 
 def start_game():
     print("--- Welcome to the Number Guessing Game ---")
-    print("I am thinking of a number between 1 and 100.")
+    print("I am thinking of a number between 1 and 50.")
     
-    # Generate a random number between 1 and 100
-    secret_number = random.randint(1, 100)
+    # Generate a random number between 1 and 50
+    secret_number = random.randint(1, 50)
     attempts = 0
     
     while True:
